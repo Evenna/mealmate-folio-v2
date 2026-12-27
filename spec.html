@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>排版说明｜饭咪 MealMate 四页作品集</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#FBF8F2;color:#1A1A1A;font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7}
+.wrap{max-width:1000px;margin:0 auto;padding:56px 40px 90px}
+h1{font-size:40px;font-weight:800;letter-spacing:-.5px;line-height:1.25;margin:0 0 10px}
+h2{font-size:26px;font-weight:700;margin:46px 0 14px;padding-bottom:10px;border-bottom:2px solid #1A1A1A}
+h3{font-size:20px;font-weight:700;margin:30px 0 10px}
+p,li{font-size:17px}
+ul,ol{padding-left:22px}
+li{margin:6px 0}
+code{background:#F1E9DC;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px}
+table{border-collapse:collapse;width:100%;margin:14px 0 6px;font-size:16px;background:#FFFEFA}
+th,td{border:1px solid #DED3BE;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#F1E9DC;font-weight:700}
+hr{border:0;border-top:1px solid #E5DCCB;margin:40px 0}
+.top{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 34px}
+.top a{display:inline-block;padding:9px 18px;border-radius:6px;font-size:15px;font-weight:600;text-decoration:none;color:#1A1A1A;background:#FFD54F}
+.top a.ghost{background:transparent;border:1px solid #1A1A1A}
+</style></head><body><div class="wrap"><div class="top"><a href="preview.html">← 回预览页</a><a class="ghost" href="index.html" target="_blank">看原文件</a><a class="ghost" href="record/index.html">执行记录</a><a class="ghost" href="mealmate-folio-v2-source.zip">源码包</a></div><h1>饭咪 MealMate｜四页作品集 · 排版说明</h1>
+<p>这一版是<strong>只用素材包（Hermes-HD-1.zip / Hermes-HD-2.zip）里的 20 张图 + 项目资料 + 交付要求，从零重做</strong>的独立版本。不复用旧版（<code>Evenna/mealmate-folio</code>）的任何 HTML/CSS。</p>
+<h2>1. 画布与栅格</h2>
+<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody>
+<tr><td>页面尺寸</td><td>1920 × 1080 px（16:9），共 4 页</td></tr>
+<tr><td>页边距</td><td>上 50 / 左右 64 / 下 34 px</td></tr>
+<tr><td>页面背景</td><td><code>#FBF8F2</code>（暖纸色）</td></tr>
+<tr><td>页头</td><td>左「眉标 + 主标题」，右一句说明；下压 2px 黑线，<code>padding-bottom:12px</code></td></tr>
+<tr><td>页脚</td><td><code>margin-top:auto</code> 推到底，1px <code>#E5DCCB</code> 上边线，16px <code>#8C8170</code> 左右分列</td></tr>
+<tr><td>右上角装饰</td><td>420×420 径向暖黄光晕 <code>rgba(255,213,79,.30)</code> → 透明</td></tr>
+<tr><td>断页</td><td><code>.page{break-after:page}</code>，最后一页 auto；<code>@page{size:1920px 1080px;margin:0}</code></td></tr>
+</tbody></table>
+<p>页内主体统一 <code>display:grid/flex</code> + <code>margin-top:auto</code> 让内容撑满、页脚贴底，<strong>不靠绝对定位摆版</strong>，所以不会出现内容压页脚。</p>
+<h2>2. 色板</h2>
+<table><thead><tr><th>用途</th><th>色值</th></tr></thead><tbody>
+<tr><td>正文 / 主黑</td><td><code>#1A1A1A</code></td></tr>
+<tr><td>强调黄（标记块、柱状高亮）</td><td><code>#FFD54F</code></td></tr>
+<tr><td>深金（小圆点、序号）</td><td><code>#C9A227</code></td></tr>
+<tr><td>次级文字</td><td><code>#6F665A</code></td></tr>
+<tr><td>弱文字 / 眉标</td><td><code>#8C8170</code></td></tr>
+<tr><td>卡片底</td><td><code>#FFFEFA</code></td></tr>
+<tr><td>卡片描边</td><td><code>#DED3BE</code></td></tr>
+<tr><td>分隔线</td><td><code>#E5DCCB</code></td></tr>
+<tr><td>图表轨道</td><td><code>#EFE7D6</code></td></tr>
+<tr><td>节点底（浅）</td><td><code>#F7F1E4</code></td></tr>
+<tr><td>深色条 / 深色节点</td><td><code>#1A1A1A</code> 底 + <code>#FBF8F2</code> 字</td></tr>
+</tbody></table>
+<h2>3. 字阶</h2>
+<table><thead><tr><th>角色</th><th>字号 / 字重</th></tr></thead><tbody>
+<tr><td>页主标题</td><td>50px / 800，<code>letter-spacing:-.5px</code>，行高 1.16</td></tr>
+<tr><td>数据大字（<code>.num</code>）</td><td>52px / 800（<code>.num.em</code> 44px），等宽数字 <code>tnum</code>，<code>white-space:nowrap</code></td></tr>
+<tr><td>卡片标题</td><td>22px / 700</td></tr>
+<tr><td>主体正文</td><td>22px / 400，行高 1.34–1.45</td></tr>
+<tr><td>小标题 / 节点</td><td>20–24px / 600–800</td></tr>
+<tr><td>说明、图注、脚注</td><td>16–17px，<code>#8C8170</code></td></tr>
+<tr><td>公式下标</td><td>18px（公式内 20px），<code>top:.28em;line-height:0</code> —— 避免 Chrome 把 <code>&lt;sub&gt;</code> 压到 14px 以下</td></tr>
+</tbody></table>
+<p>字体栈：<code>PingFang SC / Hiragino Sans GB / Noto Sans SC / Source Han Sans SC / Microsoft YaHei</code>，全部系统字体，<strong>无外链字体</strong>（离线打开不掉字）。</p>
+<h2>4. 逐页结构</h2>
+<h3>P1 · 为什么需要饭咪</h3>
+<ul>
+<li>主体两列：<code>1046px + 706px</code>，列间距 40px。</li>
+<li>左列：2×2 数据格（<code>.stat</code> 顶部 3px 黑线，数字 52px + 22px 说明），下面接一张「独自吃饭比例」横向条形图卡（轨道 <code>#EFE7D6</code>、高亮 <code>#FFD54F</code>、对比项 <code>#1A1A1A</code>），条形图用 flex 撑满剩余高度。</li>
+<li>右列：顶部 418px 主视觉（M08，<code>object-position:50% 18%</code> 让主体上移不吃切）+ 下面「设计假设」卡（黄方块列表 + 17px 灰色补充句）。</li>
+</ul>
+<h3>P2 · 用户旅程</h3>
+<ul>
+<li>左右：<code>388px + 1fr</code>，间距 26px。</li>
+<li>左列两张卡：①「在家共餐」步骤卡（图 + 三步序号）；②「远程喂食」卡（两张小图 + 中间箭头 + 说明）。</li>
+<li>右列三条路线 lane（<code>.lane</code> 高 226px，<code>132px 1fr</code> 网格：左边路线名 + 徽标 + 「人：… / 设备：…」小字，右边是带箭头的节点流水线：图 → 手机缩略图 → 节点 → 结果，<code>justify-content:space-between</code> 撑满整宽）。</li>
+<li>底部一条 112px 黑色通条（<code>.strip</code>）：三条路线<strong>共用出口</strong>，左侧小字引导「三条路线 / 都汇到这里」，右侧列出汇聚后的结果，视觉上把三路收成一路。</li>
+</ul>
+<h3>P3 · 产品系统</h3>
+<ul>
+<li>上排四栏：<code>292px / 500px / 420px / 1fr</code>，高 398px</li>
+</ul>
+<ol>
+<li>产品照（M19）+ 图注；</li>
+<li>「双向同步」示意卡：手写 SVG 双箭头（上送 / 下发）+ 两条说明文字，SVG 用 <code>display:block;height:auto</code> 随卡片缩放，不固定像素高度；</li>
+<li>深色界面截图（M20，<code>#141414</code> 底）；</li>
+<li>三行角色分工（左侧 3px 黄色竖线）。</li>
+</ol>
+<ul>
+<li>下排：4 张等宽 zone 卡，每张 <code>118px 1fr</code>（手机截图 M16 等 + 23px 标题 + 20px 要点列表 + 黄点）。</li>
+<li>页底一条 104px 规格条（<code>.spec</code>），列出硬件参数。</li>
+</ul>
+<h3>P4 · FEEL 成长系统</h3>
+<ul>
+<li>左：四维度 → 16 型组合的说明 + 更新规则（<strong>只有确认且去重后的长期偏好事件才会更新维度</strong>）。</li>
+<li>右上：公式 <code>H ← (1−η)H + η·z</code>，<code>P = 100 · clip(0.5 + 0.2H, 0, 1)</code>，η 取 0.05 / 0.10 / 0.20。</li>
+<li>右下：自算自画的曲线图（<code>η=[0.05,0.10,0.20]</code>，<code>z=[+1]×10 + [−1]×5</code>，Y 轴 40–70），SVG 手绘，非截图。</li>
+<li>底部：两张手机界面截图 + 一段性格卡示例文案。</li>
+</ul>
+<h2>5. 素材用法</h2>
+<ul>
+<li>实际引用 17 张：M01–M08、M11–M14、M16–M20（M16 复用两次，共 18 个 <code>&lt;img&gt;</code>）。M09 / M10 / M15 未被选中（同主题备选，留作替换）。</li>
+<li>全部用相对路径 <code>assets/Mxx.png</code>，<code>object-fit:cover</code> + <code>object-position</code> 微调构图，不拉伸变形。</li>
+<li>M01/M02/M04/M08/M19 等是 <strong>RGBA 透明底</strong>：必须保留 PNG，底色透出 <code>#FFFEFA</code>/<code>#FBF8F2</code>；转成 JPEG 会把透明区填白，整页偏亮。</li>
+</ul>
+<h2>6. 交付形态与打印坑</h2>
+<ul>
+<li>单个 <code>index.html</code>：内联 CSS，<strong>0 个 <code>&lt;script&gt;</code>、0 个外链</strong>（检查脚本会验证）。</li>
+<li>导出 PDF：Chrome headless，<code>width=1920px, height=1080px, print_background=True, prefer_css_page_size=True</code>，边距全 0 → 4 页，每页 1440 × 810 pt。</li>
+<li>PDF 体积：原始 PNG 直出约 35 MB；优化做法是<strong>把素材按显示尺寸的 2 倍重采样成 PNG</strong>（存 <code>build/pdf/assets</code>，17 张共 4.5 MB）再打印 → 6.46 MB，文字仍是矢量、<code>pdftotext -bbox</code> 逐词坐标与原导出完全一致（max delta 0）。</li>
+<li><strong>不要用 Ghostscript 重压</strong>：会出现 CJK 兼容字（「⼀/⼈/⽣」U+2F00 区）且第 2 页渲染偏差 6.4%。</li>
+<li><strong>不要把 RGBA PNG 转 JPEG</strong>：透明区填白，第 1 页图片区域平均灰度从 189.8 掉到 122.7。</li>
+</ul>
+<h2>7. 自检项（脚本 <code>_tools/check.py</code> + <code>_tools/overlap.py</code>）</h2>
+<table><thead><tr><th>项</th><th>阈值 / 结果</th></tr></thead><tbody>
+<tr><td>页面尺寸</td><td>4 × 1920×1080，无滚动条</td></tr>
+<tr><td>元素溢出</td><td><code>scrollHeight/scrollWidth</code> 越界数 = 0</td></tr>
+<tr><td>文字截断</td><td>叶子节点 <code>scrollHeight &gt; clientHeight+1</code> 数 = 0</td></tr>
+<tr><td>过小字</td><td>字号 &lt; 14px 的元素 = 0（<code>sub</code> 已提到 18px）</td></tr>
+<tr><td>重叠</td><td>文字/图片叶子节点两两相交 = 0</td></tr>
+<tr><td>图片加载</td><td><code>naturalWidth === 0</code> 的图 = 0（18 张全载）</td></tr>
+<tr><td>脚本 / 外链</td><td>0 / 0</td></tr>
+<tr><td>console</td><td>无 error</td></tr>
+<tr><td>页脚前空白</td><td>四页 <code>gapBeforeFooter = 0</code>（内容不压页脚、也不留大洞）</td></tr>
+</tbody></table>
+<p>检查全部通过后才导 PDF、才推送上线。</p>
+<h2>8. 线上入口</h2>
+<ul>
+<li>作品集：<code>index.html</code></li>
+<li>四页 PDF：<code>mealmate-folio-v2.pdf</code></li>
+<li>本说明：<code>spec.html</code>（可读版） / <code>排版说明.md</code></li>
+<li>执行记录：<code>record/index.html</code>（搜索 + 按角色筛选）、<code>record/transcript.md</code>、<code>record/transcript.jsonl</code></li>
+<li>源文件包：<code>mealmate-folio-v2-source.zip</code></li>
+</ul></div></body></html>
