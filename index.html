@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>饭咪 MealMate｜四页作品集</title>
+<style>
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#ffffff}
+body{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;color:#1A1A1A;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+img{display:block}
+.page{width:1920px;height:1080px;padding:50px 64px 34px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#FBF8F2;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.page::after{content:"";position:absolute;right:0;top:0;width:420px;height:420px;background:radial-gradient(circle at 100% 0,rgba(255,213,79,.30),rgba(255,213,79,0) 70%);pointer-events:none}
+.phead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #1A1A1A;padding-bottom:12px;position:relative;z-index:1}
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;color:#8C8170}
+.eyebrow::before{content:"";display:inline-block;width:10px;height:10px;background:#FFD54F;margin-right:10px;vertical-align:1px}
+.title{font-size:50px;font-weight:800;letter-spacing:-.5px;line-height:1.16;margin-top:8px}
+.hright{font-size:17px;line-height:1.5;color:#6F665A;text-align:right;max-width:460px}
+.pfoot{margin-top:auto;display:flex;justify-content:space-between;font-size:16px;color:#8C8170;border-top:1px solid #E5DCCB;padding-top:10px;position:relative;z-index:1}
+.card{background:#FFFEFA;border:1px solid #DED3BE;border-radius:4px}
+.ctitle{font-size:22px;font-weight:700;line-height:1.3}
+.note{font-size:16px;line-height:1.45;color:#8C8170}
+
+/* ---------- P1 ---------- */
+.p1body{display:grid;grid-template-columns:1046px 706px;gap:40px;margin-top:22px;flex:1;min-height:0;position:relative;z-index:1}
+.p1left{display:flex;flex-direction:column;gap:18px;min-height:0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;flex:0 0 auto}
+.stat{border-top:3px solid #1A1A1A;padding-top:10px;height:148px}
+.num{font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-1.5px;font-feature-settings:"tnum";white-space:nowrap}
+.num.em{font-size:44px}
+.lab{font-size:22px;font-weight:600;margin-top:10px;line-height:1.3}
+.stat .note{margin-top:6px}
+.chartcard{flex:1;min-height:0;padding:20px 24px;display:flex;flex-direction:column}
+.charthead{display:flex;align-items:baseline;gap:14px;flex:0 0 auto}
+.bars{margin-top:14px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.bar{display:grid;grid-template-columns:170px 1fr 120px;align-items:center;gap:14px;height:62px}
+.bname{font-size:22px;font-weight:600}
+.btrack{height:28px;background:#EFE7D6;position:relative;border-radius:2px}
+.bfill{height:28px;background:#FFD54F;border-radius:2px}
+.bfill.dark{background:#1A1A1A}
+.bval{font-size:25px;font-weight:800;text-align:right;font-feature-settings:"tnum"}
+.p1right{display:flex;flex-direction:column;gap:18px;min-height:0}
+.hero{height:418px;flex:0 0 auto;border-radius:4px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.assume{flex:1;min-height:0;padding:18px 22px}
+.assume ul{list-style:none;margin-top:10px}
+.assume li{font-size:22px;line-height:1.35;padding-left:24px;position:relative;margin-bottom:11px}
+.assume li::before{content:"";position:absolute;left:0;top:11px;width:12px;height:12px;background:#FFD54F}
+.assume li b{font-weight:700}
+.assume li span{display:block;font-size:17px;color:#6F665A;line-height:1.4;margin-top:2px}
+
+/* ---------- P2 ---------- */
+.p2body{display:grid;grid-template-columns:388px 1fr;gap:26px;margin-top:20px;flex:1;min-height:0;position:relative;z-index:1}
+.p2left{display:flex;flex-direction:column;gap:16px;min-height:0}
+.c1{flex:0 0 auto;padding:16px 18px}
+.c1 figure{height:196px;margin-top:12px;border-radius:3px;overflow:hidden}
+.c1 figure img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.steps3{margin-top:12px}
+.steps3 div{font-size:22px;line-height:1.3;margin-bottom:7px;display:flex;gap:8px}
+.steps3 i{font-style:normal;font-weight:800;color:#B58B00;flex:0 0 auto}
+.c2{flex:1;min-height:0;padding:16px 18px}
+.c2figs{display:grid;grid-template-columns:1fr 26px 1fr;align-items:center;gap:6px;margin-top:12px}
+.c2figs figure{height:150px;border-radius:3px;overflow:hidden}
+.c2figs figure img{width:100%;height:100%;object-fit:cover}
+.c2txt{font-size:22px;line-height:1.36;margin-top:12px}
+.lanes{display:flex;flex-direction:column;gap:14px;min-height:0}
+.lane{height:226px;padding:12px 18px;display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:center}
+.lanename{font-size:24px;font-weight:800;line-height:1.22}
+.lanesub{font-size:16px;color:#8C8170;line-height:1.35;margin-top:6px}
+.lanebadge{display:inline-block;font-size:16px;font-weight:700;color:#1A1A1A;background:#FFD54F;padding:2px 7px;border-radius:2px;margin-bottom:6px}
+.flow{display:flex;align-items:center;gap:8px;justify-content:space-between;width:100%}
+.fig{flex:0 0 auto;border-radius:3px;overflow:hidden}
+.fig img{width:100%;height:100%;object-fit:cover}
+.fig.f44{height:172px;width:258px}
+.fig.f44 img{object-position:50% 50%}
+.thumb{flex:0 0 auto;width:82px;height:172px;border:1px solid #E5DCCB;border-radius:7px;overflow:hidden;background:#fff}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.tlab{font-size:16px;color:#6F665A;text-align:center;margin-top:5px}
+.twrap{display:flex;flex-direction:column;flex:0 0 auto;align-items:center}
+.node{font-size:21px;line-height:1.3;padding:9px 13px;background:#F7F1E4;border-radius:3px}
+.node b{font-weight:700}
+.node .ns{display:block;font-size:16px;color:#8C8170;margin-top:3px}
+.node.dark{background:#1A1A1A;color:#FBF8F2}
+.node.dark .ns{color:#C9BFA9}
+.node.acc{background:#FFE9A8}
+.ar{flex:0 0 auto;width:24px;height:16px}
+.strip{height:112px;margin-top:14px;background:#1A1A1A;color:#FBF8F2;border-radius:4px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.strip .snode{font-size:23px;line-height:1.25;font-weight:600}
+.strip .snode span{display:block;font-size:16px;font-weight:400;color:#C9BFA9}
+.strip .sar{flex:0 0 auto;width:24px;height:16px}
+.strip .sright{font-size:16px;color:#C9BFA9;line-height:1.4;text-align:right;max-width:300px}
+
+/* ---------- P3 ---------- */
+.p3body{display:flex;flex-direction:column;gap:16px;margin-top:18px;flex:1;min-height:0;position:relative;z-index:1}
+.p3row1{display:grid;grid-template-columns:292px 500px 420px 1fr;gap:22px;height:398px}
+.p3prod figure{height:352px;border-radius:4px;overflow:hidden;background:#F6F1E6}
+.p3prod img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.cap{font-size:22px;line-height:1.3;margin-top:10px;font-weight:600}
+.cap span{display:block;font-size:16px;font-weight:400;color:#8C8170;margin-top:3px}
+.sync{height:398px;padding:14px 18px;display:flex;flex-direction:column}
+.sync .ctitle{flex:0 0 auto}
+.p3dark figure{height:338px;border-radius:4px;overflow:hidden;background:#141414}
+.p3dark img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.roles{display:flex;flex-direction:column;gap:14px}
+.role{border-left:3px solid #FFD54F;padding-left:14px}
+.role h4{font-size:22px;font-weight:700}
+.role p{font-size:22px;line-height:1.34;margin-top:4px}
+.role p span{font-size:16px;color:#8C8170;display:block;margin-top:3px}
+.zones{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;height:292px}
+.zone{padding:12px 14px;display:grid;grid-template-columns:118px 1fr;gap:13px}
+.shot{height:266px;width:118px;border:1px solid #E5DCCB;border-radius:7px;overflow:hidden;background:#fff}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+.zt{font-size:23px;font-weight:800;line-height:1.2}
+.zt span{display:block;font-size:16px;font-weight:500;color:#8C8170;margin-top:2px}
+.zi{list-style:none;margin-top:9px}
+.zi li{font-size:20px;line-height:1.25;margin-bottom:7px;padding-left:14px;position:relative}
+.zi li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:#C9A227}
+.spec{height:104px;padding:0 22px;display:flex;align-items:center;gap:28px}
+.sw{display:flex;align-items:center;gap:10px}
+.sw i{display:block;width:34px;height:34px;border:1px solid #D8CEBB;border-radius:2px}
+.sw b{font-size:17px;font-weight:600}
+.spec .stxt{font-size:22px;line-height:1.3}
+.spec .stxt span{font-size:16px;color:#8C8170;display:block}
+.spec svg{margin-left:auto;flex:0 0 auto}
+
+/* ---------- P4 ---------- */
+.p4body{display:grid;grid-template-columns:940px 1fr;gap:38px;margin-top:18px;flex:1;min-height:0;position:relative;z-index:1}
+.p4left{display:flex;flex-direction:column;gap:14px;min-height:0}
+.dims{flex:0 0 auto;padding:14px 18px;display:grid;grid-template-columns:1fr 118px;gap:16px}
+.dim{margin-top:6px}
+.dimrow{display:grid;grid-template-columns:64px 1fr 64px;align-items:center;gap:8px;height:30px}
+.dimrow .pole{font-size:17px;color:#6F665A}
+.dimrow .pole.r{text-align:right}
+.dimline{height:8px;background:#EFE7D6;border-radius:4px;position:relative}
+.dimline i{position:absolute;top:-5px;left:calc(50% - 9px);width:18px;height:18px;border-radius:50%;background:#1A1A1A;border:3px solid #FFD54F}
+.dimname{font-size:22px;font-weight:700;line-height:1.2;margin-top:2px}
+.dimname span{font-size:16px;font-weight:500;color:#8C8170;margin-left:6px;letter-spacing:.02em}
+.dimgrid{display:flex;flex-direction:column;justify-content:center;border-radius:4px;overflow:hidden}
+.dimgrid img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.types{flex:1;min-height:0;padding:12px 16px 14px}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px;height:calc(100% - 42px)}
+.tcol{display:flex;flex-direction:column;gap:6px}
+.thead{padding:5px 8px;border-radius:3px;background:#1A1A1A;color:#FBF8F2}
+.thead b{font-size:19px;display:block;line-height:1.2}
+.thead span{font-size:16px;color:#FFD54F;letter-spacing:.06em}
+.tcell{flex:1;display:flex;align-items:center;gap:7px;padding:0 8px;border-radius:3px;background:#F7F1E4;border-left:4px solid #C9A227}
+.tcell em{font-style:normal;font-size:16px;font-weight:700;color:#B58B00;letter-spacing:.02em;flex:0 0 auto}
+.tcell b{font-size:19px;font-weight:600;line-height:1.15}
+.tcol:nth-child(2) .tcell{background:#FFF4CE;border-left-color:#E0A800}
+.tcol:nth-child(3) .tcell{background:#F7F1E4;border-left-color:#8C8170}
+.tcol:nth-child(4) .tcell{background:#FFF4CE;border-left-color:#1A1A1A}
+.rules{flex:0 0 auto;padding:14px 18px}
+.rules ul{list-style:none;margin-top:6px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.rules li{font-size:20px;line-height:1.3;padding-left:18px;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;background:#FFD54F}
+.rules li b{display:block;font-size:20px;font-weight:700}
+.p4right{display:flex;flex-direction:column;gap:14px;min-height:0}
+.formula{flex:0 0 auto;padding:14px 20px}
+.formula .fx{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.5;margin-top:4px;letter-spacing:.01em}
+sub{font-size:18px;position:relative;top:.28em;line-height:0}
+.formula .fx sub{font-size:20px}
+.formula .fx i{font-style:italic}
+.formula .fx sub{font-size:20px}
+.formula .conds{font-size:17px;color:#6F665A;margin-top:4px;line-height:1.4}
+.chart{flex:1;min-height:0;padding:12px 14px 8px;display:flex;flex-direction:column}
+.chart h3{font-size:22px;font-weight:700}
+.chart h3 span{font-size:16px;font-weight:400;color:#8C8170;margin-left:10px}
+.chart svg{flex:1;min-height:0;width:100%}
+.notes{flex:0 0 auto;padding:12px 18px 14px}
+.lg{display:flex;gap:22px;margin-top:4px}
+.lg div{display:flex;align-items:center;gap:8px;font-size:19px}
+.lg i{display:block;width:26px;height:5px;border-radius:3px}
+.notes p{font-size:20px;line-height:1.34;margin-top:8px}
+.notes p b{font-weight:700}
+.notes .disc{font-size:16px;color:#8C8170;margin-top:8px;line-height:1.4}
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1 ==================== -->
+<section class="page">
+  <header class="phead">
+    <div>
+      <div class="eyebrow">01 / 为什么需要饭咪</div>
+      <h1 class="title">一个人吃饭，正在变成多数人的日常</h1>
+    </div>
+    <div class="hright">饭咪 MealMate<br>可携带的毛绒餐桌设备 + 手机应用<br>面向经常独自吃饭的年轻人</div>
+  </header>
+
+  <div class="p1body">
+    <div class="p1left">
+      <div class="stats">
+        <div class="stat">
+          <div class="num">1.5–2 亿</div>
+          <div class="lab">预测的独居人口规模</div>
+          <div class="note">研究摘录给出的预测区间</div>
+        </div>
+        <div class="stat">
+          <div class="num em">4.9 / 5.2</div>
+          <div class="lab">生活评价：独食组 / 每周共餐一次组</div>
+          <div class="note">只说明相关性，不是因果</div>
+        </div>
+        <div class="stat">
+          <div class="num">58.56%</div>
+          <div class="lab">单人进餐时选择自炊</div>
+          <div class="note">多选数据，四类方式见图</div>
+        </div>
+        <div class="stat">
+          <div class="num">2.1 亿</div>
+          <div class="lab">轻社交话题阅读量</div>
+          <div class="note">阅读量 ≠ 用户人数</div>
+        </div>
+      </div>
+
+      <div class="chartcard card">
+        <div class="charthead">
+          <div class="ctitle">单人进餐方式</div>
+          <div class="note">多选，选择比例合计 170.65%</div>
+        </div>
+        <div class="bars">
+          <div class="bar">
+            <div class="bname">自炊</div>
+            <div class="btrack"><div class="bfill dark" style="width:58.56%"></div></div>
+            <div class="bval">58.56%</div>
+          </div>
+          <div class="bar">
+            <div class="bname">便利食品</div>
+            <div class="btrack"><div class="bfill" style="width:53.19%"></div></div>
+            <div class="bval">53.19%</div>
+          </div>
+          <div class="bar">
+            <div class="bname">外卖</div>
+            <div class="btrack"><div class="bfill" style="width:39.77%"></div></div>
+            <div class="bval">39.77%</div>
+          </div>
+          <div class="bar">
+            <div class="bname">餐馆</div>
+            <div class="btrack"><div class="bfill" style="width:19.13%"></div></div>
+            <div class="bval">19.13%</div>
+          </div>
+        </div>
+        <div class="note">四项可同时选择，因此用条形而非饼图；条长按 0–100% 比例绘制。</div>
+      </div>
+    </div>
+
+    <div class="p1right">
+      <figure class="hero"><img src="assets/M08.png" alt="一个人坐在沙发上等待"></figure>
+      <div class="assume card">
+        <div class="ctitle">三个设计假设，不是研究结论</div>
+        <ul>
+          <li><b>低负担的陪伴</b><span>不需要开口，也不必约人，餐桌旁就有一个会回应的对象。</span></li>
+          <li><b>饮食健康</b><span>先看见自己吃了什么，记录才成立，分析才有内容。</span></li>
+          <li><b>可选择的社交</b><span>想连就连，不想连就安静吃；不把社交当成使用前提。</span></li>
+        </ul>
+        <div class="note">以上数字用于设计表达，来源与统计口径尚待复核。</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="pfoot"><span>饭咪 MealMate｜四页作品集 · 概念方案，界面指标与数值为示例</span><span>01 / 04</span></footer>
+</section>
+
+<!-- ==================== PAGE 2 ==================== -->
+<section class="page">
+  <header class="phead">
+    <div>
+      <div class="eyebrow">02 / 用户旅程</div>
+      <h1 class="title">从第一次绑定，到愿意每天记录</h1>
+    </div>
+    <div class="hright">在家共餐、外出偶遇、远程喂食是三种替代选择<br>每一步标出：人在哪 / 设备在哪 / 谁触发 / 结果</div>
+  </header>
+
+  <div class="p2body">
+    <div class="p2left">
+      <div class="c1 card">
+        <div class="ctitle">起点 · 只发生一次</div>
+        <figure><img src="assets/M01.png" alt="初次使用时捧起设备并绑定"></figure>
+        <div class="steps3">
+          <div><i>①</i><span>扫描设备底部 ID</span></div>
+          <div><i>②</i><span>绑定并给它起名字</span></div>
+          <div><i>③</i><span>填写问卷：用餐时间、做饭频率、陪伴偏好</span></div>
+        </div>
+      </div>
+      <div class="c2 card">
+        <div class="ctitle">可选前置 · 采购与厨房</div>
+        <div class="c2figs">
+          <figure><img src="assets/M02.png" alt="采购时设备看到挑选的商品"></figure>
+          <svg width="26" height="16" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8h17" stroke="#C9A227" stroke-width="2.5"/><path d="M13 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <figure><img src="assets/M03.png" alt="厨房里给出食谱与备餐提醒"></figure>
+        </div>
+        <p class="c2txt">采购时设备能看到挑进购物车的商品；下锅时给出食谱与备餐提醒。</p>
+        <p class="note" style="margin-top:8px">采购与烹饪都可跳过：外食不需要先备餐。</p>
+      </div>
+    </div>
+
+    <div class="lanes">
+      <div class="lane card">
+        <div>
+          <div class="lanename">在家共餐</div>
+          <div class="lanesub">人：餐桌<br>设备：餐桌</div>
+        </div>
+        <div class="flow">
+          <figure class="fig f44"><img src="assets/M04.png" alt="在家吃面，设备在桌旁"></figure>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="node acc"><b>头顶摄像头识别餐食</b><span class="ns">设备自动触发</span></div>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="node"><b>表情回应</b><span class="ns">当场反馈</span></div>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="node dark"><b>完成的用餐进入日记</b><span class="ns">单餐分析 / 周月报告</span></div>
+        </div>
+      </div>
+
+      <div class="lane card">
+        <div>
+          <div class="lanename">外出偶遇</div>
+          <div class="lanesub">人：餐厅<br>设备：同行</div>
+        </div>
+        <div class="flow">
+          <figure class="fig f44"><img src="assets/M05.png" alt="把设备带到餐厅"></figure>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="node"><b>在餐厅同样识别食物</b><span class="ns">设备触发</span></div>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <figure class="fig f44" style="width:190px"><img src="assets/M06.png" alt="两台设备在同一家店的不同餐桌"></figure>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="node acc"><b>同餐桌提示匹配</b><span class="ns">双方同意后交换 ID</span></div>
+        </div>
+      </div>
+
+      <div class="lane card">
+        <div>
+          <div class="lanename">远程喂食</div>
+          <div class="lanesub">人：办公室<br>设备：在家</div>
+        </div>
+        <div class="flow">
+          <figure class="fig f44"><img src="assets/M07.png" alt="人在办公室，设备在家，用虚线相连"></figure>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="twrap"><div class="thumb"><img src="assets/M12.png" alt="手机拍照"></div><div class="tlab">拍照</div></div>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="twrap"><div class="thumb"><img src="assets/M13.png" alt="手机预览"></div><div class="tlab">预览</div></div>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="twrap"><div class="thumb"><img src="assets/M14.png" alt="手机确认已分享"></div><div class="tlab">确认</div></div>
+          <svg class="ar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#C9A227" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#C9A227" stroke-width="2.5"/></svg>
+          <div class="node dark"><b>家中设备回应</b><span class="ns">手机触发；也可发起通话</span></div>
+        </div>
+      </div>
+
+      <div class="strip">
+        <div class="snode">完成的用餐<span>人 · 设备 · 手机任一端确认</span></div>
+        <svg class="sar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#FFD54F" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#FFD54F" stroke-width="2.5"/></svg>
+        <div class="snode">饮食日记<span>单餐分析</span></div>
+        <svg class="sar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#FFD54F" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#FFD54F" stroke-width="2.5"/></svg>
+        <div class="snode">周 / 月报告<span>趋势与习惯</span></div>
+        <svg class="sar" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h15" stroke="#FFD54F" stroke-width="2.5"/><path d="M11 2l6 6-6 6" fill="none" stroke="#FFD54F" stroke-width="2.5"/></svg>
+        <div class="snode">成长故事<span>社交与陪伴沉淀</span></div>
+        <div class="sright">偶遇只交换 ID 建立好友关系，本身不产生餐食记录</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="pfoot"><span>饭咪 MealMate｜四页作品集 · 三种情境是替代选择，不是连续步骤</span><span>02 / 04</span></footer>
+</section>
+
+<!-- ==================== PAGE 3 ==================== -->
+<section class="page">
+  <header class="phead">
+    <div>
+      <div class="eyebrow">03 / 产品系统</div>
+      <h1 class="title">设备负责在场，手机负责在场之外</h1>
+    </div>
+    <div class="hright">设备与 App 双向同步状态<br>设备：在场感知与回应 · 手机：主动操作、远程连接与回顾</div>
+  </header>
+
+  <div class="p3body">
+    <div class="p3row1">
+      <div class="p3prod">
+        <figure><img src="assets/M20.png" alt="毛绒餐桌设备，正面屏幕显示表情"></figure>
+        <div class="cap">毛绒餐桌设备<span>头顶摄像头 · 正面表情屏 · 底部 ID</span></div>
+      </div>
+
+      <div class="sync card">
+        <div class="ctitle">双向同步</div>
+        <svg viewBox="0 0 464 326" width="100%" style="display:block;height:auto;flex:0 0 auto" role="img" aria-label="设备与手机双向同步示意">
+          <rect x="0" y="0" width="464" height="104" rx="4" fill="#1A1A1A"/>
+          <text x="20" y="40" font-size="24" font-weight="700" fill="#FBF8F2">设备</text>
+          <text x="20" y="70" font-size="18" fill="#C9BFA9">在场感知 · 表情回应 · 头顶摄像头</text>
+          <text x="20" y="94" font-size="18" fill="#C9BFA9">电量 · 底部 ID · 扬声器</text>
+
+          <rect x="0" y="222" width="464" height="104" rx="4" fill="#FFD54F"/>
+          <text x="20" y="262" font-size="24" font-weight="700" fill="#1A1A1A">手机 App</text>
+          <text x="20" y="292" font-size="18" fill="#4A443B">主动操作 · 远程连接 · 回顾</text>
+          <text x="20" y="316" font-size="18" fill="#4A443B">拍照喂食 · 通话 · 日记与报告</text>
+
+          <path d="M60 216V124" stroke="#1A1A1A" stroke-width="3" fill="none"/>
+          <path d="M60 112l-7 13h14z" fill="#1A1A1A"/>
+          <path d="M92 112V210" stroke="#B58B00" stroke-width="3" fill="none"/>
+          <path d="M92 222l-7 -13h14z" fill="#B58B00"/>
+          <text x="122" y="146" font-size="19" font-weight="700" fill="#1A1A1A">餐食事件 · 表情 · 电量上送</text>
+          <text x="122" y="176" font-size="16" fill="#8C8170">识别结果与日记条目一并同步</text>
+          <text x="122" y="214" font-size="19" font-weight="700" fill="#B58B00">拍照 · 通话 · 提醒下发</text>
+        </svg>
+      </div>
+
+      <div class="p3dark">
+        <figure><img src="assets/M19.png" alt="设备与手机并排"></figure>
+        <div class="cap">同一套状态，两端可见<span>在场识别、远程操作、回顾串在同一条链上</span></div>
+      </div>
+
+      <div class="roles">
+        <div class="role">
+          <h4>在场识别</h4>
+          <p>人在旁边，设备自己看、自己回应。<span>头顶摄像头识别餐食，屏幕给出表情。</span></p>
+        </div>
+        <div class="role">
+          <h4>远程操作</h4>
+          <p>人不在身边，只有手机能发起操作。<span>拍照、预览、确认都在手机上，确认后设备才回应。</span></p>
+        </div>
+        <div class="role">
+          <h4>日记</h4>
+          <p>两种方式完成的用餐都进同一条日记。<span>单餐分析、周月报告都从这里长出来。</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="zones">
+      <div class="zone card">
+        <div class="shot"><img src="assets/M11.png" alt="Home 首页"></div>
+        <div>
+          <div class="zt">Home<span>首页</span></div>
+          <ul class="zi">
+            <li>电量</li>
+            <li>拍照喂食</li>
+            <li>通话</li>
+            <li>日记与报告</li>
+          </ul>
+          <p class="note" style="margin-top:4px">拍照喂食与通话都在首屏</p>
+        </div>
+      </div>
+      <div class="zone card">
+        <div class="shot"><img src="assets/M18.png" alt="Neighborhood 社区"></div>
+        <div>
+          <div class="zt">Neighborhood<span>社区</span></div>
+          <ul class="zi">
+            <li>超市</li>
+            <li>体检中心</li>
+            <li>换肤</li>
+            <li>配饰</li>
+          </ul>
+          <p class="note" style="margin-top:4px">超市与体检中心在社区里</p>
+        </div>
+      </div>
+      <div class="zone card">
+        <div class="shot"><img src="assets/M17.png" alt="Social 社交"></div>
+        <div>
+          <div class="zt">Social<span>社交</span></div>
+          <ul class="zi">
+            <li>偶遇</li>
+            <li>好友</li>
+            <li>附近发现</li>
+          </ul>
+          <p class="note" style="margin-top:4px">好友来自偶遇时交换的 ID</p>
+        </div>
+      </div>
+      <div class="zone card">
+        <div class="shot"><img src="assets/M16.png" alt="Profile 个人中心"></div>
+        <div>
+          <div class="zt">Profile<span>个人中心</span></div>
+          <ul class="zi">
+            <li>FEEL 四维</li>
+            <li>徽章</li>
+            <li>成长故事</li>
+            <li>隐私与订阅</li>
+          </ul>
+          <p class="note" style="margin-top:4px">FEEL 四维见第 04 页</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="spec card">
+      <div class="sw"><i style="background:#FBF8F2"></i><b>暖白底</b></div>
+      <div class="sw"><i style="background:#FFD54F"></i><b>#FFD54F</b></div>
+      <div class="sw"><i style="background:#1A1A1A"></i><b>墨黑文字</b></div>
+      <div class="stxt">12 列栅格 · 24pt 页边距 · 16pt 列距<span>构图可按内容变化，栅格与强调色不变</span></div>
+      <svg width="404" height="54" viewBox="0 0 404 54" aria-hidden="true">
+        <rect x="0" y="0" width="404" height="54" fill="none" stroke="#E5DCCB"/>
+        <rect x="8" y="8" width="28" height="38" fill="#FFD54F" opacity=".85"/>
+        <rect x="42" y="8" width="28" height="38" fill="#FFD54F" opacity=".55"/>
+        <rect x="76" y="8" width="28" height="38" fill="#FFD54F" opacity=".85"/>
+        <rect x="110" y="8" width="28" height="38" fill="#FFD54F" opacity=".55"/>
+        <rect x="144" y="8" width="28" height="38" fill="#FFD54F" opacity=".85"/>
+        <rect x="178" y="8" width="28" height="38" fill="#FFD54F" opacity=".55"/>
+        <rect x="212" y="8" width="28" height="38" fill="#FFD54F" opacity=".85"/>
+        <rect x="246" y="8" width="28" height="38" fill="#FFD54F" opacity=".55"/>
+        <rect x="280" y="8" width="28" height="38" fill="#FFD54F" opacity=".85"/>
+        <rect x="314" y="8" width="28" height="38" fill="#FFD54F" opacity=".55"/>
+        <rect x="348" y="8" width="28" height="38" fill="#FFD54F" opacity=".85"/>
+        <rect x="382" y="8" width="14" height="38" fill="#FFD54F" opacity=".55"/>
+      </svg>
+    </div>
+  </div>
+
+  <footer class="pfoot"><span>饭咪 MealMate｜四页作品集 · 界面为示例数据，四区功能与规范来自设计评审资料</span><span>03 / 04</span></footer>
+</section>
+
+<!-- ==================== PAGE 4 ==================== -->
+<section class="page">
+  <header class="phead">
+    <div>
+      <div class="eyebrow">04 / FEEL 成长系统</div>
+      <h1 class="title">什么会改变它的性格</h1>
+    </div>
+    <div class="hright">四个维度 → 16 型组合<br>只有确认且去重后的长期偏好事件，才会更新对应维度</div>
+  </header>
+
+  <div class="p4body">
+    <div class="p4left">
+      <div class="dims card">
+        <div>
+          <div class="ctitle">四个维度，每个维度只有两端</div>
+          <div class="dim">
+            <div class="dimname">Feeling 感受<span>探索 / 稳定</span></div>
+            <div class="dimrow"><div class="pole">探索</div><div class="dimline"><i></i></div><div class="pole r">稳定</div></div>
+          </div>
+          <div class="dim">
+            <div class="dimname">Engagement 参与<span>表达 / 陪伴</span></div>
+            <div class="dimrow"><div class="pole">表达</div><div class="dimline"><i></i></div><div class="pole r">陪伴</div></div>
+          </div>
+          <div class="dim">
+            <div class="dimname">Empathy 共情<span>敏感 / 平静</span></div>
+            <div class="dimrow"><div class="pole">敏感</div><div class="dimline"><i></i></div><div class="pole r">平静</div></div>
+          </div>
+          <div class="dim">
+            <div class="dimname">Logic 逻辑<span>理性 / 感性</span></div>
+            <div class="dimrow"><div class="pole">理性</div><div class="dimline"><i></i></div><div class="pole r">感性</div></div>
+          </div>
+        </div>
+        <div class="dimgrid"><img src="assets/M16.png" alt="FEEL 四维滑块界面"></div>
+      </div>
+
+      <div class="types card">
+        <div class="ctitle">16 型 = 参与 × 逻辑 分四组，每组再按 感受 × 共情 分四种</div>
+        <div class="tgrid">
+          <div class="tcol">
+            <div class="thead"><b>表达 × 理性</b><span>E · L</span></div>
+            <div class="tcell"><em>EL1</em><b>探索 · 敏感</b></div>
+            <div class="tcell"><em>EL2</em><b>探索 · 平静</b></div>
+            <div class="tcell"><em>EL3</em><b>稳定 · 敏感</b></div>
+            <div class="tcell"><em>EL4</em><b>稳定 · 平静</b></div>
+          </div>
+          <div class="tcol">
+            <div class="thead"><b>表达 × 感性</b><span>E · S</span></div>
+            <div class="tcell"><em>ES1</em><b>探索 · 敏感</b></div>
+            <div class="tcell"><em>ES2</em><b>探索 · 平静</b></div>
+            <div class="tcell"><em>ES3</em><b>稳定 · 敏感</b></div>
+            <div class="tcell"><em>ES4</em><b>稳定 · 平静</b></div>
+          </div>
+          <div class="tcol">
+            <div class="thead"><b>陪伴 × 理性</b><span>C · L</span></div>
+            <div class="tcell"><em>CL1</em><b>探索 · 敏感</b></div>
+            <div class="tcell"><em>CL2</em><b>探索 · 平静</b></div>
+            <div class="tcell"><em>CL3</em><b>稳定 · 敏感</b></div>
+            <div class="tcell"><em>CL4</em><b>稳定 · 平静</b></div>
+          </div>
+          <div class="tcol">
+            <div class="thead"><b>陪伴 × 感性</b><span>C · S</span></div>
+            <div class="tcell"><em>CS1</em><b>探索 · 敏感</b></div>
+            <div class="tcell"><em>CS2</em><b>探索 · 平静</b></div>
+            <div class="tcell"><em>CS3</em><b>稳定 · 敏感</b></div>
+            <div class="tcell"><em>CS4</em><b>稳定 · 平静</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rules card">
+        <ul>
+          <li><b>暂时疲惫不写入</b>只触发当下的回应，不改维度</li>
+          <li><b>没触发就保持原值</b>未触发更新时，维度停在原值</li>
+          <li><b>长期偏好才更新</b>确认且去重后的长期偏好事件，才更新维度</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="p4right">
+      <div class="formula card">
+        <div class="fx"><i>H</i><sub>t</sub> = (1 − η) <i>H</i><sub>t−1</sub> + η <i>z</i><sub>t</sub></div>
+        <div class="fx"><i>P</i><sub>t</sub> = 100 × clip(0.5 + 0.2 <i>H</i><sub>t</sub>, 0, 1)</div>
+        <div class="conds">H<sub>0</sub> = 0，所以 P<sub>0</sub> = 50；clip 把结果限制在 0 至 1；z 为事件方向（+1 / −1），η 为学习率。</div>
+      </div>
+
+      <div class="chart card">
+        <h3>三条模拟曲线：同一串事件，三种学习率<span>先 10 次 z = +1，再 5 次 z = −1</span></h3>
+        <svg viewBox="0 0 760 372" role="img" aria-label="三条学习率模拟曲线">
+          <g stroke="#EFE7D6" stroke-width="1">
+            <line x1="96" y1="28" x2="736" y2="28"/>
+            <line x1="96" y1="127.3" x2="736" y2="127.3"/>
+            <line x1="96" y1="226.7" x2="736" y2="226.7"/>
+            <line x1="96" y1="326" x2="736" y2="326"/>
+          </g>
+          <g font-size="16" fill="#8C8170" text-anchor="end">
+            <text x="82" y="34">70</text>
+            <text x="82" y="133">60</text>
+            <text x="82" y="232">50</text>
+            <text x="82" y="332">40</text>
+          </g>
+          <g font-size="16" fill="#8C8170" text-anchor="middle">
+            <text x="96" y="352">0</text>
+            <text x="309.3" y="352">5</text>
+            <text x="522.7" y="352">10</text>
+            <text x="736" y="352">15</text>
+            <text x="416" y="370" font-size="16" fill="#6F665A">事件序号 t</text>
+          </g>
+          <text x="96" y="14" font-size="16" fill="#6F665A">Pₜ 亲和度</text>
+
+          <line x1="522.7" y1="28" x2="522.7" y2="326" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="5 6"/>
+          <text x="512" y="20" font-size="16" font-weight="700" fill="#1A1A1A" text-anchor="end">t = 10，事件转为 z = −1</text>
+
+          <polyline fill="none" stroke="#A99A7B" stroke-width="2.5" stroke-linejoin="round" points="96.0,226.7 138.7,216.7 181.3,207.3 224.0,198.3 266.7,189.8 309.3,181.7 352.0,174.0 394.7,166.7 437.3,159.8 480.0,153.2 522.7,146.9 565.3,160.9 608.0,174.1 650.7,186.7 693.3,198.6 736.0,209.9"/>
+          <polyline fill="none" stroke="#E0A800" stroke-width="3" stroke-linejoin="round" points="96.0,226.7 138.7,206.8 181.3,188.9 224.0,172.8 266.7,158.3 309.3,145.3 352.0,133.6 394.7,123.0 437.3,113.5 480.0,105.0 522.7,97.3 565.3,130.1 608.0,159.6 650.7,186.2 693.3,210.1 736.0,231.6"/>
+          <polyline fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round" points="96.0,226.7 138.7,186.9 181.3,155.1 224.0,129.7 266.7,109.4 309.3,93.1 352.0,80.1 394.7,69.7 437.3,61.3 480.0,54.7 522.7,49.3 565.3,124.5 608.0,184.7 650.7,232.8 693.3,271.3 736.0,302.1"/>
+
+          <circle cx="522.7" cy="49.3" r="5" fill="#1A1A1A"/>
+          <circle cx="522.7" cy="97.3" r="4.5" fill="#E0A800"/>
+          <circle cx="522.7" cy="146.9" r="4" fill="#A99A7B"/>
+          <text x="510" y="42" font-size="17" font-weight="700" fill="#1A1A1A" text-anchor="end">67.9</text>
+          <text x="510" y="90" font-size="17" font-weight="700" fill="#B58B00" text-anchor="end">63.0</text>
+          <text x="510" y="140" font-size="17" font-weight="700" fill="#8C8170" text-anchor="end">58.0</text>
+        </svg>
+      </div>
+
+      <div class="notes card">
+        <div class="lg">
+          <div><i style="background:#A99A7B"></i>η = 0.05</div>
+          <div><i style="background:#E0A800"></i>η = 0.10</div>
+          <div><i style="background:#1A1A1A"></i>η = 0.20</div>
+        </div>
+        <p><b>η 决定反应速度。</b>η = 0.20 十次正向事件后到 67.9，但五次负向事件后就回落到 42.4；η = 0.05 到 58.0，负向事件后只回到 51.7。</p>
+        <p><b>转折都在第 10 次之后。</b>事件方向反转，三条线同向下行，幅度由 η 决定：学得快的，被推翻也快。</p>
+        <div class="disc">模拟仅用于说明响应速度，不代表真实用户数据。</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="pfoot"><span>饭咪 MealMate｜四页作品集 · 16 型由四个维度的两端组合而成，本页为概念定义</span><span>04 / 04</span></footer>
+</section>
+
+</body>
+</html>
